@@ -101,6 +101,8 @@ Each experiment is trained independently using the same architecture and trainin
 
 ![Generated images for beta 0.01](imgs/genb1.png)
 
+**Latent Space through PCA**
+![Latent space of a 512 dimension embeding](imgs/pcab1.png)
 ## Observations
 
 The experiments are intended to explore the following:
@@ -124,6 +126,5 @@ Results and observations will be updated as experiments are completed.
 
 - Experiment with different latent dimensions.
 - Explore β scheduling and KL annealing.
-- Compare PCA visualizations of latent representations.
 - Experiment with more advanced VAE architectures.
 - Investigate techniques for improving generated image quality.

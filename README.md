@@ -91,15 +91,15 @@ Each experiment is trained independently using the same architecture and trainin
 
 **Loss Curves**
 
-![Loss curves for beta 0.01](imgs/lossb1.png)
+![Loss curves for beta 0.01](imgs/loss_b1.png)
 
 **Reconstructed Images**
 
-![Reconstructed images for beta 0.01](imgs/reconstruction1.png)
+![Reconstructed images for beta 0.01](imgs/reconstructionb1.png)
 
 **Randomly Generated Images**
 
-![Generated images for beta 0.01](imgs/gen1.png)
+![Generated images for beta 0.01](imgs/genb1.png)
 
 ## Observations
 

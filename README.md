@@ -81,7 +81,7 @@ Each experiment is trained independently using the same architecture and trainin
 
 **Reconstructed Images**
 
-![Reconstructed images for beta 0.01](imgs/reconstruction01.png)
+![Reconstructed images for beta 0.01](imgs/reconstructionb01.png)
 
 **Randomly Generated Images**
 

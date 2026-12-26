@@ -63,43 +63,43 @@ Each experiment is trained independently using the same architecture and trainin
 
 **Loss Curves**
 
-![Loss curves for beta 0.001](images/final_b001.png)
+![Loss curves for beta 0.001](imgs/final_b001.png)
 
 **Reconstructed Images**
 
-![Reconstructed images for beta 0.001](images/img_b001.png)
+![Reconstructed images for beta 0.001](imgs/img_b001.png)
 
 **Randomly Generated Images**
 
-![Generated images for beta 0.001](images/genb001.png)
+![Generated images for beta 0.001](imgs/genb001.png)
 
 ### Experiment 3: β = 0.01
 
 **Loss Curves**
 
-![Loss curves for beta 0.01](images/graphb01.png)
+![Loss curves for beta 0.01](imgs/graphb01.png)
 
 **Reconstructed Images**
 
-![Reconstructed images for beta 0.01](images/reconstruction01.png)
+![Reconstructed images for beta 0.01](imgs/reconstruction01.png)
 
 **Randomly Generated Images**
 
-![Generated images for beta 0.01](images/gen01.png)
+![Generated images for beta 0.01](imgs/gen01.png)
 
 ### Experiment 3: β = 0.1
 
 **Loss Curves**
 
-![Loss curves for beta 0.01](images/lossb1.png)
+![Loss curves for beta 0.01](imgs/lossb1.png)
 
 **Reconstructed Images**
 
-![Reconstructed images for beta 0.01](images/reconstruction1.png)
+![Reconstructed images for beta 0.01](imgs/reconstruction1.png)
 
 **Randomly Generated Images**
 
-![Generated images for beta 0.01](images/gen1.png)
+![Generated images for beta 0.01](imgs/gen1.png)
 
 ## Observations
 

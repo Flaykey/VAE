@@ -22,7 +22,7 @@ The model consists of:
 - Decoder: Transposed convolutional neural network
 - Latent dimensions: 512
 - Optimizer: Adam
-- Learning rate: 0.001
+- Learning rates: 0.0001, 0.001, 0.01, 0.1
 - Loss: Binary Cross-Entropy + KL Divergence
 
 ## Objective Function
